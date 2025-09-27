@@ -1,14 +1,14 @@
 import "../css/NavBar.css"
 import CartWidget from "./CartWidget.jsx";
+import { NavLink } from "react-router-dom";
 
 const NavBar = ()=>{
     return(
         <nav className="nav-container">
-            <a href=""><img className="logo" src="../logo.png" alt="logo" /></a>
-            <a href="">Inicio</a>
-            <a href="">Moda</a>
-            <a href="">Álbums</a>
-            <a href="">Promos</a>
+            <NavLink to="/"><img className="logo" src="../logo.png" alt="logo" /></NavLink>
+            <NavLink to="/category/moda">Moda</NavLink>
+            <NavLink to="/category/merch">Merch</NavLink>
+            <NavLink to="/category/K-Dramas">K-Dramas</NavLink>
             <CartWidget/>
         </nav>
     )
